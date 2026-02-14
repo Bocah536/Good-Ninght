@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Malam Sayang 🌙💑</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .font-romantic { font-family: 'Dancing Script', cursive; }
+    .font-body { font-family: 'Quicksand', sans-serif; }
+    
+    html, body { height: 100%; }
+    
+    /* Twinkling Stars */
+    .star {
+      position: absolute;
+      animation: twinkle 3s ease-in-out infinite;
+      opacity: 0.6;
+    }
+    
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+    
+    /* Floating particles */
+    .particle {
+      position: absolute;
+      animation: float 8s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0) translateX(0); opacity: 0.4; }
+      50% { transform: translateY(-30px) translateX(15px); opacity: 0.8; }
+    }
+    
+    /* Button Effects */
+    .btn-romantic {
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(139, 69, 19, 0.3);
+    }
+    .btn-romantic:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 8px 25px rgba(139, 69, 19, 0.5);
+    }
+    
+    /* Soft glow effect */
+    .glow {
+      box-shadow: 0 0 30px rgba(255, 215, 0, 0.4), inset 0 0 20px rgba(255, 255, 255, 0.2);
+    }
+    
+    /* Moon glow */
+    .moon-glow {
+      animation: moonGlow 4s ease-in-out infinite;
+    }
+    
+    @keyframes moonGlow {
+      0%, 100% { box-shadow: 0 0 20px rgba(255, 255, 200, 0.5); }
+      50% { box-shadow: 0 0 40px rgba(255, 255, 200, 0.8); }
+    }
+    
+    /* Heart animation */
+    .floating-heart {
+      animation: heartFloat 4s ease-in infinite;
+      opacity: 0.7;
+    }
+    
+    @keyframes heartFloat {
+      0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+      50% { transform: translateY(-40px) rotate(10deg); opacity: 0.8; }
+      100% { transform: translateY(-80px) rotate(-10deg); opacity: 0; }
+    }
+    
+    /* Letter animation */
+    .letter-overlay {
+      backdrop-filter: blur(10px);
+      animation: fadeIn 0.3s ease-out;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    
+    .letter-content {
+      animation: letterOpen 0.6s ease-out;
+    }
+    
+    @keyframes letterOpen {
+      0% { transform: scale(0.5) rotateX(90deg); opacity: 0; }
+      100% { transform: scale(1) rotateX(0deg); opacity: 1; }
+    }
+    
+    /* Sparkle effect */
+    .sparkle {
+      animation: sparkle 1.5s ease-in-out infinite;
+    }
+    
+    @keyframes sparkle {
+      0%, 100% { opacity: 0.3; transform: scale(0.8); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+    
+    /* Couple animation */
+    .couple-scene {
+      animation: sceneAppear 0.8s ease-out;
+    }
+    
+    @keyframes sceneAppear {
+      0% { transform: scale(0.8); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    
+    .bear-left {
+      animation: moveLeft 2s ease-in-out forwards;
+    }
+    
+    @keyframes moveLeft {
+      0% { transform: translateX(-100px); opacity: 0; }
+      50% { transform: translateX(0); opacity: 1; }
+      100% { transform: translateX(0); opacity: 1; }
+    }
+    
+    .bear-right {
+      animation: moveRight 1s ease-out 0.5s forwards;
+      opacity: 0;
+    }
+    
+    @keyframes moveRight {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    
+    .moon-shine {
+      animation: shine 2s ease-in-out 1.5s forwards;
+      opacity: 0;
+    }
+    
+    @keyframes shine {
+      0% { transform: scale(0); opacity: 0; }
+      50% { transform: scale(1.1); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body class="h-full font-body">
+  <div id="app-container" class="h-full w-full overflow-auto relative" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+    
+    <!-- Stars Background -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+      <span class="star" style="left: 10%; top: 15%; animation-delay: 0s;">⭐</span>
+      <span class="star" style="left: 20%; top: 25%; animation-delay: 1s;">✨</span>
+      <span class="star" style="left: 35%; top: 10%; animation-delay: 2s;">⭐</span>
+      <span class="star" style="left: 70%; top: 20%; animation-delay: 0.5s;">✨</span>
+      <span class="star" style="left: 85%; top: 35%; animation-delay: 1.5s;">⭐</span>
+      <span class="star" style="left: 15%; top: 70%; animation-delay: 2.5s;">✨</span>
+      <span class="star" style="left: 75%; top: 70%; animation-delay: 3s;">⭐</span>
+      <span class="star" style="left: 50%; top: 80%; animation-delay: 0.8s;">✨</span>
+      
+      <span class="particle" style="left: 5%; top: 50%; animation-delay: 0s;">💫</span>
+      <span class="particle" style="left: 95%; top: 40%; animation-delay: 1s;">💫</span>
+      <span class="particle" style="left: 50%; top: 60%; animation-delay: 2s;">💫</span>
+    </div>
+    
+    <!-- Main Content -->
+    <main class="relative z-10 flex flex-col items-center justify-center min-h-full px-4 py-8">
+      
+      <!-- Moon & Title -->
+      <div class="text-center mb-12">
+        <div class="mb-6 inline-block">
+          <svg width="120" height="120" viewBox="0 0 120 120" class="moon-glow">
+            <defs>
+              <radialGradient id="moonGradient">
+                <stop offset="0%" style="stop-color:#fffacd;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#ffd700;stop-opacity:1" />
+              </radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="55" fill="url(#moonGradient)"/>
+            <circle cx="70" cy="50" r="15" fill="#1a1a2e" opacity="0.3"/>
+            <circle cx="45" cy="70" r="8" fill="#1a1a2e" opacity="0.2"/>
+          </svg>
+        </div>
+        <h1 id="main-title" class="font-romantic text-5xl md:text-7xl mb-4" style="color: #ffd700; text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);">
+          Selamat Malam
+        </h1>
+        <p id="recipient-display" class="text-2xl md:text-3xl font-romantic" style="color: #e0e0e0;">
+          Untuk Orang Tersayang 💕
+        </p>
+      </div>
+      
+      <!-- Buttons Section -->
+      <div class="flex flex-col sm:flex-row gap-6 mb-8">
+        
+        <!-- Message Button -->
+        <button id="btn-message" class="btn-romantic px-8 py-4 rounded-full text-white font-semibold text-lg flex items-center gap-3" style="background: linear-gradient(135deg, #8b4513 0%, #d2691e 100%);">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="M22 6L12 13L2 6"/>
+          </svg>
+          Baca Pesan Malam 💌
+        </button>
+        
+        <!-- Animation Button -->
+        <button id="btn-moment" class="btn-romantic px-8 py-4 rounded-full text-white font-semibold text-lg flex items-center gap-3" style="background: linear-gradient(135deg, #b8860b 0%, #8b4513 100%);">
+          <span class="text-2xl">🌙</span>
+          Lihat Momen Spesial ✨
+        </button>
+      </div>
+      
+      <!-- Signature -->
+      <p id="sender-display" class="text-lg font-romantic" style="color: #ffd700;">
+        Dengan sepenuh cinta 💑
+      </p>
+      
+    </main>
+    
+    <!-- Message Letter Overlay -->
+    <div id="message-overlay" class="fixed inset-0 z-50 hidden items-center justify-center p-4 letter-overlay" style="background: rgba(0, 0, 0, 0.7);">
+      <div class="letter-content max-w-2xl w-full rounded-3xl relative overflow-hidden glow" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); border: 2px solid rgba(255, 215, 0, 0.2);">
+        
+        <!-- Top Border Glow -->
+        <div class="absolute top-0 left-0 right-0 h-1" style="background: linear-gradient(90deg, transparent, #ffd700, transparent);"></div>
+        
+        <!-- Close Button -->
+        <button id="close-message" class="absolute top-6 right-6 w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 z-10 text-2xl" style="background: rgba(255, 215, 0, 0.1); color: #ffd700; border: 2px solid rgba(255, 215, 0, 0.3);">
+          ✕
+        </button>
+        
+        <!-- Letter Content -->
+        <div class="px-8 md:px-12 py-10 md:py-12">
+          
+          <!-- Top Decoration -->
+          <div class="text-center mb-6">
+            <div class="inline-block">
+              <span class="text-5xl block mb-2">🌙</span>
+              <div class="flex justify-center gap-3">
+                <span class="text-xl sparkle">✨</span>
+                <span class="text-2xl">💕</span>
+                <span class="text-xl sparkle">✨</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Title -->
+          <h2 class="font-romantic text-center text-5xl mb-2" style="color: #ffd700;">Malam Indah Untukmu</h2>
+          <div class="text-center mb-8">
+            <div class="w-20 h-1 mx-auto" style="background: linear-gradient(90deg, transparent, #ffd700, transparent);"></div>
+          </div>
+          
+          <!-- Message Content -->
+          <div class="space-y-5 mb-8" style="color: #e0e0e0;">
+            
+            <!-- Greeting -->
+            <p id="letter-recipient" class="font-romantic text-3xl text-center" style="color: #ffd700; margin-bottom: 12px;">Sayang,</p>
+            
+            <!-- Message -->
+            <div class="space-y-4 text-lg leading-7">
+              <p id="letter-message">
+                Saat malam ini tiba, aku ingin mengatakan bahwa hari ini menjadi lebih indah karena darimu. Terima kasih telah menjadi bagian dari hidupku.
+              </p>
+              
+              <p>
+                Semoga istirahat malam yang nyenyak membuat hatimu lebih tenang dan bahagia.
+              </p>
+              
+              <p>
+                Mimpi indah dan tidur yang berkualitas untukmu. Aku di sini selalu memikirkan dirimu.
+              </p>
+            </div>
+            
+            <!-- Signature -->
+            <div class="text-center pt-6 border-t border-rgba(255, 215, 0, 0.2)" style="border-top-color: rgba(255, 215, 0, 0.2);">
+              <p id="letter-sender" class="font-romantic text-3xl" style="color: #ffd700; margin-bottom: 4px;">~ Cinta Kamu 💑</p>
+              <p class="text-sm" style="color: #b8860b;">Selamanya di hatimu</p>
+            </div>
+          </div>
+          
+          <!-- Bottom Decoration -->
+          <div class="flex justify-center gap-4 mb-4 mt-8">
+            <span class="text-2xl animate-pulse">💕</span>
+            <span class="text-3xl animate-pulse" style="animation-delay: 0.2s;">🌙</span>
+            <span class="text-2xl animate-pulse" style="animation-delay: 0.4s;">💕</span>
+          </div>
+          
+          <!-- Sweet ending -->
+          <div class="text-center space-y-2">
+            <p class="font-romantic text-sm" style="color: #ffd700; letter-spacing: 2px;">Selamat Malam Sayang ✨</p>
+          </div>
+        </div>
+        
+        <!-- Bottom Border Glow -->
+        <div class="absolute bottom-0 left-0 right-0 h-1" style="background: linear-gradient(90deg, transparent, #ffd700, transparent);"></div>
+      </div>
+    </div>
+    
+    <!-- Special Moment Animation Overlay -->
+    <div id="moment-overlay" class="fixed inset-0 z-50 hidden items-center justify-center p-4" style="background: linear-gradient(135deg, rgba(26, 26, 46, 0.9) 0%, rgba(22, 33, 62, 0.9) 100%);">
+      <div class="couple-scene max-w-2xl w-full text-center">
+        
+        <!-- Close Button -->
+        <button id="close-moment" class="absolute top-4 right-4 w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 z-10" style="background: rgba(255, 215, 0, 0.1); color: #ffd700; border: 2px solid rgba(255, 215, 0, 0.3); font-size: 24px;">
+          ✕
+        </button>
+        
+        <!-- Scene Title -->
+        <h2 class="font-romantic text-4xl md:text-5xl mb-8" style="color: #ffd700;">Momen Spesial Malam 🌙💑</h2>
+        
+        <!-- Couple Scene -->
+        <div class="relative h-80 md:h-96 rounded-3xl overflow-hidden" style="background: linear-gradient(180deg, #0f3460 0%, #1a1a2e 50%, #16213e 100%); border: 2px solid rgba(255, 215, 0, 0.2);">
+          
+          <!-- Stars in background -->
+          <div class="absolute top-8 left-10 text-3xl sparkle">⭐</div>
+          <div class="absolute top-12 right-16 text-2xl sparkle" style="animation-delay: 0.5s;">✨</div>
+          <div class="absolute top-1/3 left-1/4 text-xl sparkle" style="animation-delay: 1s;">⭐</div>
+          
+          <!-- Moon backdrop -->
+          <div class="absolute top-16 left-1/2 transform -translate-x-1/2">
+            <svg width="100" height="100" viewBox="0 0 120 120" style="opacity: 0.8;">
+              <defs>
+                <radialGradient id="moonGradient2">
+                  <stop offset="0%" style="stop-color:#fffacd;stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:#ffd700;stop-opacity:0.8" />
+                </radialGradient>
+              </defs>
+              <circle cx="60" cy="60" r="50" fill="url(#moonGradient2)"/>
+              <circle cx="68" cy="50" r="12" fill="#0f3460" opacity="0.3"/>
+            </svg>
+          </div>
+          
+          <!-- Ground -->
+          <div class="absolute bottom-0 left-0 right-0 h-24" style="background: linear-gradient(180deg, transparent 0%, rgba(45, 100, 140, 0.3) 50%, rgba(45, 60, 90, 0.5) 100%);"></div>
+          
+          <!-- Boy Bear (Left) -->
+          <div class="bear-left absolute bottom-20 left-1/4 transform -translate-x-1/2">
+            <svg width="100" height="130" viewBox="0 0 100 130">
+              <!-- Ears -->
+              <circle cx="20" cy="20" r="15" fill="#8B4513"/>
+              <circle cx="20" cy="20" r="8" fill="#D2691E"/>
+              <circle cx="80" cy="20" r="15" fill="#8B4513"/>
+              <circle cx="80" cy="20" r="8" fill="#D2691E"/>
+              <!-- Head -->
+              <circle cx="50" cy="40" r="35" fill="#8B4513"/>
+              <!-- Face -->
+              <ellipse cx="50" cy="48" rx="22" ry="18" fill="#D2691E"/>
+              <!-- Eyes happy -->
+              <circle cx="38" cy="35" r="5" fill="#2d1810"/>
+              <circle cx="62" cy="35" r="5" fill="#2d1810"/>
+              <circle cx="40" cy="33" r="2" fill="white"/>
+              <circle cx="64" cy="33" r="2" fill="white"/>
+              <!-- Nose -->
+              <ellipse cx="50" cy="46" rx="6" ry="5" fill="#2d1810"/>
+              <!-- Happy smile -->
+              <path d="M42 55 Q50 62 58 55" stroke="#2d1810" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <!-- Blush -->
+              <circle cx="32" cy="50" r="5" fill="#ffb6c1" opacity="0.5"/>
+              <circle cx="68" cy="50" r="5" fill="#ffb6c1" opacity="0.5"/>
+              <!-- Body -->
+              <ellipse cx="50" cy="95" rx="30" ry="28" fill="#8B4513"/>
+              <!-- Heart on chest -->
+              <text x="45" y="100" font-size="20">💙</text>
+            </svg>
+          </div>
+          
+          <!-- Girl Bear (Right) -->
+          <div class="bear-right absolute bottom-20 right-1/4 transform translate-x-1/2">
+            <svg width="100" height="130" viewBox="0 0 100 130">
+              <!-- Ears with ribbons -->
+              <circle cx="20" cy="20" r="15" fill="#A0522D"/>
+              <circle cx="20" cy="20" r="8" fill="#DEB887"/>
+              <circle cx="80" cy="20" r="15" fill="#A0522D"/>
+              <circle cx="80" cy="20" r="8" fill="#DEB887"/>
+              <!-- Hair long -->
+              <ellipse cx="50" cy="15" rx="40" ry="20" fill="#ff69b4"/>
+              <path d="M18 35 Q12 55 18 80" fill="#ff69b4"/>
+              <path d="M82 35 Q88 55 82 80" fill="#ff69b4"/>
+              <!-- Head -->
+              <circle cx="50" cy="40" r="35" fill="#A0522D"/>
+              <!-- Face -->
+              <ellipse cx="50" cy="48" rx="22" ry="18" fill="#DEB887"/>
+              <!-- Beautiful eyes -->
+              <circle cx="38" cy="35" r="6" fill="#2d1810"/>
+              <circle cx="62" cy="35" r="6" fill="#2d1810"/>
+              <circle cx="40" cy="32" r="2" fill="white"/>
+              <circle cx="64" cy="32" r="2" fill="white"/>
+              <!-- Eyelashes -->
+              <path d="M35 30 L33 25" stroke="#2d1810" stroke-width="1.5"/>
+              <path d="M40 28 L40 22" stroke="#2d1810" stroke-width="1.5"/>
+              <path d="M45 30 L47 25" stroke="#2d1810" stroke-width="1.5"/>
+              <path d="M55 30 L53 25" stroke="#2d1810" stroke-width="1.5"/>
+              <path d="M60 28 L60 22" stroke="#2d1810" stroke-width="1.5"/>
+              <path d="M65 30 L67 25" stroke="#2d1810" stroke-width="1.5"/>
+              <!-- Nose -->
+              <ellipse cx="50" cy="46" rx="5" ry="4" fill="#2d1810"/>
+              <!-- Sweet smile -->
+              <path d="M42 55 Q50 63 58 55" stroke="#2d1810" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <!-- Blush bigger -->
+              <circle cx="32" cy="50" r="7" fill="#ffb6c1" opacity="0.6"/>
+              <circle cx="68" cy="50" r="7" fill="#ffb6c1" opacity="0.6"/>
+              <!-- Body -->
+              <ellipse cx="50" cy="95" rx="30" ry="28" fill="#A0522D"/>
+              <!-- Pink dress -->
+              <ellipse cx="50" cy="100" rx="28" ry="25" fill="#ff69b4"/>
+              <!-- Heart on dress -->
+              <text x="45" y="105" font-size="20">💕</text>
+            </svg>
+          </div>
+          
+          <!-- Love Hearts Float -->
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+            <div style="position: relative; width: 200px; height: 100px;">
+              <span style="position: absolute; top: -20px; left: -30px; font-size: 24px; animation: heartFloat 4s ease-in infinite;">💕</span>
+              <span style="position: absolute; top: -35px; left: 0px; font-size: 28px; animation: heartFloat 4s ease-in infinite; animation-delay: 0.2s;">💗</span>
+              <span style="position: absolute; top: -20px; left: 30px; font-size: 24px; animation: heartFloat 4s ease-in infinite; animation-delay: 0.4s;">💕</span>
+              <span style="position: absolute; top: 0px; left: -40px; font-size: 20px; animation: heartFloat 4s ease-in infinite; animation-delay: 0.6s;">✨</span>
+              <span style="position: absolute; top: 0px; left: 40px; font-size: 20px; animation: heartFloat 4s ease-in infinite; animation-delay: 0.8s;">✨</span>
+            </div>
+          </div>
+          
+          <!-- Glow moon shine effect -->
+          <div class="moon-shine absolute top-20 left-1/2 transform -translate-x-1/2 text-6xl">🌙</div>
+        </div>
+        
+        <!-- Message Below Scene -->
+        <p class="font-romantic text-2xl md:text-3xl mt-8" style="color: #ffd700;">
+          "Terima kasih telah menjadi mimpi terindahku" 💑
+        </p>
+        
+        <!-- Romantic Note -->
+        <p class="text-lg mt-4" style="color: #e0e0e0;">
+          Semoga tidurmu nyenyak dan penuh dengan mimpi indah tentang kita 🌙✨
+        </p>
+        
+        <!-- Replay Button -->
+        <button id="replay-moment" class="mt-6 px-6 py-3 rounded-full text-white font-semibold transition-all hover:scale-105" style="background: linear-gradient(135deg, #8b4513 0%, #d2691e 100%);">
+          🔄 Putar Ulang Animasi
+        </button>
+      </div>
+    </div>
+    
+  </div>
+
+  <script>
+    const defaultConfig = {
+      recipient_name: "Sayang",
+      sender_name: "Cintamu",
+      love_message: "Saat malam ini tiba, aku ingin mengatakan bahwa hari ini menjadi lebih indah karena darimu. Terima kasih telah menjadi bagian dari hidupku.",
+      background_color: "#1a1a2e",
+      primary_color: "#ffd700",
+      secondary_color: "#e0e0e0",
+      text_color: "#b8860b",
+      accent_color: "#d2691e"
+    };
+
+    // DOM Elements
+    const messageOverlay = document.getElementById('message-overlay');
+    const momentOverlay = document.getElementById('moment-overlay');
+    const btnMessage = document.getElementById('btn-message');
+    const btnMoment = document.getElementById('btn-moment');
+    const closeMessage = document.getElementById('close-message');
+    const closeMoment = document.getElementById('close-moment');
+    const replayMoment = document.getElementById('replay-moment');
+
+    // Open Message
+    btnMessage.addEventListener('click', () => {
+      messageOverlay.classList.remove('hidden');
+      messageOverlay.classList.add('flex');
+    });
+
+    // Close Message
+    closeMessage.addEventListener('click', () => {
+      messageOverlay.classList.add('hidden');
+      messageOverlay.classList.remove('flex');
+    });
+
+    // Open Moment
+    btnMoment.addEventListener('click', () => {
+      momentOverlay.classList.remove('hidden');
+      momentOverlay.classList.add('flex');
+      restartAnimations();
+    });
+
+    // Close Moment
+    closeMoment.addEventListener('click', () => {
+      momentOverlay.classList.add('hidden');
+      momentOverlay.classList.remove('flex');
+    });
+
+    // Replay Animation
+    replayMoment.addEventListener('click', restartAnimations);
+
+    function restartAnimations() {
+      const scene = document.querySelector('.couple-scene');
+      const leftBear = document.querySelector('.bear-left');
+      const rightBear = document.querySelector('.bear-right');
+      
+      [scene, leftBear, rightBear].forEach(el => {
+        if (el) {
+          const classes = el.className;
+          el.className = '';
+          void el.offsetWidth;
+          el.className = classes;
+        }
+      });
+    }
+
+    // Close overlays when clicking outside
+    messageOverlay.addEventListener('click', (e) => {
+      if (e.target === messageOverlay) {
+        messageOverlay.classList.add('hidden');
+        messageOverlay.classList.remove('flex');
+      }
+    });
+
+    momentOverlay.addEventListener('click', (e) => {
+      if (e.target === momentOverlay) {
+        momentOverlay.classList.add('hidden');
+        momentOverlay.classList.remove('flex');
+      }
+    });
+
+    // Element SDK Integration
+    async function onConfigChange(config) {
+      const recipientName = config.recipient_name || defaultConfig.recipient_name;
+      const senderName = config.sender_name || defaultConfig.sender_name;
+      const loveMessage = config.love_message || defaultConfig.love_message;
+      const bgColor = config.background_color || defaultConfig.background_color;
+      const primaryColor = config.primary_color || defaultConfig.primary_color;
+      const secondaryColor = config.secondary_color || defaultConfig.secondary_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const accentColor = config.accent_color || defaultConfig.accent_color;
+
+      // Update text content
+      document.getElementById('recipient-display').textContent = `Untuk ${recipientName} 💕`;
+      document.getElementById('sender-display').textContent = `Dari ${senderName} 💑`;
+      document.getElementById('letter-recipient').textContent = `${recipientName},`;
+      document.getElementById('letter-message').textContent = loveMessage;
+      document.getElementById('letter-sender').textContent = `~ ${senderName} 💑`;
+
+      // Update colors
+      document.getElementById('app-container').style.background = `linear-gradient(135deg, ${bgColor} 0%, ${adjustColor(bgColor, -20)} 50%, ${adjustColor(bgColor, -30)} 100%)`;
+      document.getElementById('main-title').style.color = primaryColor;
+      document.getElementById('recipient-display').style.color = secondaryColor;
+      document.getElementById('sender-display').style.color = primaryColor;
+      
+      btnMessage.style.background = `linear-gradient(135deg, ${accentColor} 0%, ${adjustColor(accentColor, -20)} 100%)`;
+      btnMoment.style.background = `linear-gradient(135deg, ${adjustColor(accentColor, 20)} 0%, ${accentColor} 100%)`;
+    }
+
+    function adjustColor(hex, percent) {
+      const num = parseInt(hex.replace('#', ''), 16);
+      const amt = Math.round(2.55 * percent);
+      const R = Math.max(0, Math.min(255, (num >> 16) + amt));
+      const G = Math.max(0, Math.min(255, ((num >> 8) & 0x00FF) + amt));
+      const B = Math.max(0, Math.min(255, (num & 0x0000FF) + amt));
+      return '#' + (0x1000000 + R * 0x10000 + G * 0x100 + B).toString(16).slice(1);
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          {
+            get: () => config.background_color || defaultConfig.background_color,
+            set: (value) => { config.background_color = value; window.elementSdk.setConfig({ background_color: value }); }
+          },
+          {
+            get: () => config.primary_color || defaultConfig.primary_color,
+            set: (value) => { config.primary_color = value; window.elementSdk.setConfig({ primary_color: value }); }
+          },
+          {
+            get: () => config.secondary_color || defaultConfig.secondary_color,
+            set: (value) => { config.secondary_color = value; window.elementSdk.setConfig({ secondary_color: value }); }
+          },
+          {
+            get: () => config.text_color || defaultConfig.text_color,
+            set: (value) => { config.text_color = value; window.elementSdk.setConfig({ text_color: value }); }
+          },
+          {
+            get: () => config.accent_color || defaultConfig.accent_color,
+            set: (value) => { config.accent_color = value; window.elementSdk.setConfig({ accent_color: value }); }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ["recipient_name", config.recipient_name || defaultConfig.recipient_name],
+        ["sender_name", config.sender_name || defaultConfig.sender_name],
+        ["love_message", config.love_message || defaultConfig.love_message]
+      ]);
+    }
+
+    // Initialize SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+</body>
+</html>
